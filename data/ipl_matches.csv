@@ -1,0 +1,301 @@
+match_id,season,date,city,venue,team1,team2,toss_winner,toss_decision,innings1_team,innings2_team,innings1_runs,innings1_wickets,innings2_runs,innings2_wickets,winner,player_of_match
+1001,2021,2021-03-21,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,Punjab Kings,173,2,215,6,Punjab Kings,Ishaan Singh
+1002,2021,2021-03-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,Punjab Kings,205,0,202,1,Rajasthan Royals,Vivaan Gill
+1003,2021,2021-03-25,Mohali,PCA Stadium,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,Punjab Kings,Royal Challengers Bengaluru,213,2,198,3,Punjab Kings,Ritvik Sharma
+1004,2021,2021-03-27,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Chennai Super Kings,198,4,166,2,Kolkata Knight Riders,Reyansh Nair
+1005,2021,2021-03-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Chennai Super Kings,206,2,209,2,Chennai Super Kings,Aarav Singh
+1006,2021,2021-03-30,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,Rajasthan Royals,191,1,207,3,Rajasthan Royals,Reyansh Desai
+1007,2021,2021-04-02,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,Mumbai Indians,Gujarat Titans,200,2,159,4,Mumbai Indians,Reyansh Kapoor
+1008,2021,2021-04-03,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,Sunrisers Hyderabad,173,1,208,0,Sunrisers Hyderabad,Shaurya Iyer
+1009,2021,2021-04-06,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,Delhi Capitals,170,2,224,4,Delhi Capitals,Yash Kapoor
+1010,2021,2021-04-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Delhi Capitals,Mumbai Indians,183,5,200,2,Mumbai Indians,Arjun Sharma
+1011,2021,2021-04-09,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,Delhi Capitals,202,0,187,0,Rajasthan Royals,Shaurya Gill
+1012,2021,2021-04-12,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Mumbai Indians,175,0,195,3,Mumbai Indians,Shaurya Nair
+1013,2021,2021-04-14,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,Delhi Capitals,204,1,203,1,Sunrisers Hyderabad,Arjun Reddy
+1014,2021,2021-04-15,Mohali,PCA Stadium,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,Rajasthan Royals,193,4,209,2,Rajasthan Royals,Dhruv Joshi
+1015,2021,2021-04-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,Kolkata Knight Riders,224,0,160,0,Chennai Super Kings,Manav Joshi
+1016,2021,2021-04-20,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Gujarat Titans,191,1,190,3,Mumbai Indians,Reyansh Verma
+1017,2021,2021-04-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,Royal Challengers Bengaluru,Kolkata Knight Riders,177,4,160,0,Royal Challengers Bengaluru,Aarav Singh
+1018,2021,2021-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,bat,Delhi Capitals,Lucknow Super Giants,217,6,176,1,Delhi Capitals,Kunal Nair
+1019,2021,2021-04-26,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,Chennai Super Kings,Royal Challengers Bengaluru,222,1,211,4,Chennai Super Kings,Om Rao
+1020,2021,2021-04-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,Rajasthan Royals,Royal Challengers Bengaluru,188,3,175,0,Rajasthan Royals,Shaurya Kapoor
+1021,2021,2021-04-30,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,Rajasthan Royals,151,2,206,4,Rajasthan Royals,Ishaan Joshi
+1022,2021,2021-05-02,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,Gujarat Titans,Punjab Kings,238,2,173,3,Gujarat Titans,Kabir Sharma
+1023,2021,2021-05-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Delhi Capitals,234,6,210,4,Royal Challengers Bengaluru,Aditya Iyer
+1024,2021,2021-05-05,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Sunrisers Hyderabad,185,2,214,4,Sunrisers Hyderabad,Rohan Mehta
+1025,2021,2021-05-08,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,Kolkata Knight Riders,171,2,185,4,Kolkata Knight Riders,Kunal Rao
+1026,2021,2021-05-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Rajasthan Royals,Mumbai Indians,211,1,184,1,Rajasthan Royals,Vivaan Gill
+1027,2021,2021-05-12,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,field,Royal Challengers Bengaluru,Gujarat Titans,195,4,229,4,Gujarat Titans,Reyansh Verma
+1028,2021,2021-05-13,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,Royal Challengers Bengaluru,213,1,217,2,Royal Challengers Bengaluru,Samar Desai
+1029,2021,2021-05-15,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Rajasthan Royals,197,0,212,2,Rajasthan Royals,Ayaan Khan
+1030,2021,2021-05-17,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,Rajasthan Royals,190,1,208,6,Rajasthan Royals,Reyansh Desai
+1031,2021,2021-05-19,Mohali,PCA Stadium,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Punjab Kings,Delhi Capitals,204,0,183,4,Punjab Kings,Kabir Reddy
+1032,2021,2021-05-21,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,Chennai Super Kings,188,5,180,2,Sunrisers Hyderabad,Dev Verma
+1033,2021,2021-05-24,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Delhi Capitals,Royal Challengers Bengaluru,203,1,159,3,Delhi Capitals,Vivaan Patel
+1034,2021,2021-05-26,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,field,Kolkata Knight Riders,Gujarat Titans,199,2,223,4,Gujarat Titans,Kunal Rao
+1035,2021,2021-05-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,Royal Challengers Bengaluru,Kolkata Knight Riders,177,1,184,2,Kolkata Knight Riders,Rohan Gill
+1036,2021,2021-05-30,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,Rajasthan Royals,Royal Challengers Bengaluru,209,3,199,1,Rajasthan Royals,Samar Desai
+1037,2021,2021-05-31,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,Mumbai Indians,217,2,197,1,Chennai Super Kings,Rohan Sharma
+1038,2021,2021-06-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,Rajasthan Royals,210,1,170,2,Kolkata Knight Riders,Vivaan Sharma
+1039,2021,2021-06-05,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Mumbai Indians,Royal Challengers Bengaluru,224,4,234,3,Royal Challengers Bengaluru,Arjun Singh
+1040,2021,2021-06-07,Mohali,PCA Stadium,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,Punjab Kings,Royal Challengers Bengaluru,176,6,197,2,Royal Challengers Bengaluru,Kabir Reddy
+1041,2021,2021-06-09,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,Punjab Kings,213,1,188,5,Rajasthan Royals,Ayaan Rao
+1042,2021,2021-06-11,Mohali,PCA Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,Punjab Kings,189,1,147,4,Delhi Capitals,Reyansh Kulkarni
+1043,2021,2021-06-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Kolkata Knight Riders,180,1,188,2,Kolkata Knight Riders,Aarav Singh
+1044,2021,2021-06-15,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,Chennai Super Kings,214,2,153,2,Mumbai Indians,Reyansh Nair
+1045,2021,2021-06-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Delhi Capitals,field,Gujarat Titans,Delhi Capitals,210,4,160,2,Gujarat Titans,Ishaan Kulkarni
+1046,2021,2021-06-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,bat,Kolkata Knight Riders,Lucknow Super Giants,224,1,213,2,Kolkata Knight Riders,Dhruv Rao
+1047,2021,2021-06-20,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,field,Punjab Kings,Lucknow Super Giants,179,0,209,1,Lucknow Super Giants,Ayaan Kulkarni
+1048,2021,2021-06-23,Mohali,PCA Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Punjab Kings,Royal Challengers Bengaluru,223,4,192,0,Punjab Kings,Aarav Joshi
+1049,2021,2021-06-24,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,Rajasthan Royals,207,3,211,2,Rajasthan Royals,Ayaan Rao
+1050,2021,2021-06-27,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,bat,Mumbai Indians,Lucknow Super Giants,191,5,208,2,Lucknow Super Giants,Aditya Khan
+1051,2021,2021-06-28,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,Chennai Super Kings,197,3,187,1,Gujarat Titans,Manav Singh
+1052,2021,2021-06-30,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Gujarat Titans,bat,Gujarat Titans,Rajasthan Royals,202,3,220,2,Rajasthan Royals,Neil Gill
+1053,2021,2021-07-02,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,Rajasthan Royals,213,1,196,1,Delhi Capitals,Neil Joshi
+1054,2021,2021-07-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,Delhi Capitals,Kolkata Knight Riders,184,1,190,3,Kolkata Knight Riders,Om Mehta
+1055,2021,2021-07-06,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Chennai Super Kings,Gujarat Titans,240,3,180,2,Chennai Super Kings,Aditya Nair
+1056,2021,2021-07-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,Kolkata Knight Riders,Royal Challengers Bengaluru,179,2,207,1,Royal Challengers Bengaluru,Shaurya Kapoor
+1057,2021,2021-07-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field,Lucknow Super Giants,Chennai Super Kings,190,0,171,4,Lucknow Super Giants,Kabir Desai
+1058,2021,2021-07-13,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field,Lucknow Super Giants,Chennai Super Kings,190,1,183,1,Lucknow Super Giants,Manav Joshi
+1059,2021,2021-07-14,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,Punjab Kings,179,1,205,0,Punjab Kings,Samar Nair
+1060,2021,2021-07-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,bat,Delhi Capitals,Lucknow Super Giants,171,2,200,5,Lucknow Super Giants,Dhruv Rao
+1061,2022,2022-03-20,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,Mumbai Indians,Sunrisers Hyderabad,222,0,185,2,Mumbai Indians,Shaurya Sharma
+1062,2022,2022-03-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,Chennai Super Kings,208,1,203,3,Kolkata Knight Riders,Ritvik Reddy
+1063,2022,2022-03-24,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,Rajasthan Royals,175,4,153,2,Mumbai Indians,Kunal Desai
+1064,2022,2022-03-27,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Gujarat Titans,206,1,229,4,Gujarat Titans,Ritvik Patel
+1065,2022,2022-03-29,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Sunrisers Hyderabad,Gujarat Titans,154,4,192,1,Gujarat Titans,Reyansh Singh
+1066,2022,2022-03-30,Mohali,PCA Stadium,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Punjab Kings,Sunrisers Hyderabad,231,3,188,2,Punjab Kings,Vivaan Khan
+1067,2022,2022-04-02,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,Delhi Capitals,193,2,183,2,Rajasthan Royals,Rohan Verma
+1068,2022,2022-04-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,212,3,214,3,Punjab Kings,Arjun Gill
+1069,2022,2022-04-05,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,Delhi Capitals,238,2,194,4,Chennai Super Kings,Aditya Iyer
+1070,2022,2022-04-08,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,Mumbai Indians,Royal Challengers Bengaluru,209,1,209,0,Tie,Krish Verma
+1071,2022,2022-04-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,Chennai Super Kings,194,3,236,3,Chennai Super Kings,Neil Kulkarni
+1072,2022,2022-04-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Punjab Kings,166,2,244,0,Punjab Kings,Krish Sharma
+1073,2022,2022-04-13,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,Sunrisers Hyderabad,182,1,211,3,Sunrisers Hyderabad,Ishaan Iyer
+1074,2022,2022-04-15,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,Kolkata Knight Riders,212,1,164,1,Rajasthan Royals,Rohan Khan
+1075,2022,2022-04-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Delhi Capitals,Gujarat Titans,194,4,215,1,Gujarat Titans,Arjun Sharma
+1076,2022,2022-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Delhi Capitals,Royal Challengers Bengaluru,197,3,187,1,Delhi Capitals,Samar Desai
+1077,2022,2022-04-22,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Mumbai Indians,Chennai Super Kings,215,2,192,3,Mumbai Indians,Vivaan Verma
+1078,2022,2022-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,Rajasthan Royals,186,2,232,3,Rajasthan Royals,Ritvik Khan
+1079,2022,2022-04-25,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Chennai Super Kings,198,2,202,3,Chennai Super Kings,Manav Joshi
+1080,2022,2022-04-27,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat,Punjab Kings,Lucknow Super Giants,163,1,211,3,Lucknow Super Giants,Aditya Reddy
+1081,2022,2022-04-29,Mohali,PCA Stadium,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,Rajasthan Royals,210,3,186,2,Punjab Kings,Ishaan Singh
+1082,2022,2022-05-01,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Rajasthan Royals,Mumbai Indians,180,1,209,3,Mumbai Indians,Samar Patel
+1083,2022,2022-05-03,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,Chennai Super Kings,200,1,211,3,Chennai Super Kings,Arjun Khan
+1084,2022,2022-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Mumbai Indians,158,1,180,1,Mumbai Indians,Vivaan Verma
+1085,2022,2022-05-07,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Punjab Kings,Mumbai Indians,204,2,223,1,Mumbai Indians,Kunal Iyer
+1086,2022,2022-05-10,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,Royal Challengers Bengaluru,Chennai Super Kings,254,2,172,0,Royal Challengers Bengaluru,Arjun Mehta
+1087,2022,2022-05-11,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Lucknow Super Giants,Gujarat Titans,204,1,202,1,Lucknow Super Giants,Manav Singh
+1088,2022,2022-05-13,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat,Punjab Kings,Lucknow Super Giants,187,1,247,4,Lucknow Super Giants,Kunal Nair
+1089,2022,2022-05-16,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field,Chennai Super Kings,Gujarat Titans,224,2,171,1,Chennai Super Kings,Yash Mehta
+1090,2022,2022-05-17,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,Rajasthan Royals,212,2,173,1,Mumbai Indians,Manav Nair
+1091,2022,2022-05-19,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,bat,Kolkata Knight Riders,Lucknow Super Giants,166,3,199,2,Lucknow Super Giants,Kabir Gill
+1092,2022,2022-05-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Delhi Capitals,180,0,176,0,Kolkata Knight Riders,Reyansh Kulkarni
+1093,2022,2022-05-24,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Royal Challengers Bengaluru,179,2,194,2,Royal Challengers Bengaluru,Rohan Gill
+1094,2022,2022-05-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,Mumbai Indians,182,2,228,1,Mumbai Indians,Kabir Nair
+1095,2022,2022-05-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Kolkata Knight Riders,200,3,197,5,Royal Challengers Bengaluru,Kunal Patel
+1096,2022,2022-05-30,Mohali,PCA Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Punjab Kings,188,3,205,4,Punjab Kings,Kunal Iyer
+1097,2022,2022-05-31,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,Mumbai Indians,210,1,170,1,Lucknow Super Giants,Kabir Rao
+1098,2022,2022-06-03,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,Punjab Kings,179,2,231,0,Punjab Kings,Om Rao
+1099,2022,2022-06-05,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Kolkata Knight Riders,Mumbai Indians,223,1,191,4,Kolkata Knight Riders,Shaurya Nair
+1100,2022,2022-06-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bengaluru,Rajasthan Royals,191,0,216,2,Rajasthan Royals,Dev Iyer
+1101,2022,2022-06-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,Kolkata Knight Riders,Royal Challengers Bengaluru,220,1,234,0,Royal Challengers Bengaluru,Aarav Kulkarni
+1102,2022,2022-06-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,174,3,180,2,Royal Challengers Bengaluru,Yash Gill
+1103,2022,2022-06-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field,Delhi Capitals,Royal Challengers Bengaluru,221,4,232,5,Royal Challengers Bengaluru,Rohan Gill
+1104,2022,2022-06-15,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Gujarat Titans,bat,Gujarat Titans,Rajasthan Royals,169,1,226,2,Rajasthan Royals,Aarav Iyer
+1105,2022,2022-06-16,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,Mumbai Indians,210,1,215,2,Mumbai Indians,Vivaan Patel
+1106,2022,2022-06-18,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,field,Punjab Kings,Gujarat Titans,201,1,201,1,Tie,Vivaan Rao
+1107,2022,2022-06-21,Mohali,PCA Stadium,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Punjab Kings,182,4,200,2,Punjab Kings,Ishaan Singh
+1108,2022,2022-06-22,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Chennai Super Kings,188,2,223,4,Chennai Super Kings,Om Singh
+1109,2022,2022-06-24,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat,Gujarat Titans,Kolkata Knight Riders,208,0,195,2,Gujarat Titans,Arjun Khan
+1110,2022,2022-06-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,Rajasthan Royals,199,3,213,2,Rajasthan Royals,Arjun Sharma
+1111,2022,2022-06-28,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,Sunrisers Hyderabad,214,0,171,8,Mumbai Indians,Arjun Reddy
+1112,2022,2022-07-01,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat,Lucknow Super Giants,Mumbai Indians,178,1,199,3,Mumbai Indians,Dev Desai
+1113,2022,2022-07-02,Mohali,PCA Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,Chennai Super Kings,178,2,220,2,Chennai Super Kings,Kunal Khan
+1114,2022,2022-07-05,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Lucknow Super Giants,Punjab Kings,174,2,184,5,Punjab Kings,Ritvik Joshi
+1115,2022,2022-07-06,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat,Lucknow Super Giants,Kolkata Knight Riders,217,1,194,4,Lucknow Super Giants,Aarav Kapoor
+1116,2022,2022-07-08,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,field,Punjab Kings,Gujarat Titans,174,6,167,3,Punjab Kings,Aarav Iyer
+1117,2022,2022-07-10,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Punjab Kings,Mumbai Indians,216,2,165,1,Punjab Kings,Ishaan Joshi
+1118,2022,2022-07-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,Mumbai Indians,198,2,191,3,Rajasthan Royals,Neil Verma
+1119,2022,2022-07-14,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,Punjab Kings,175,1,201,4,Punjab Kings,Manav Desai
+1120,2022,2022-07-17,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,Kolkata Knight Riders,186,2,171,3,Chennai Super Kings,Shaurya Nair
+1121,2023,2023-03-21,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Punjab Kings,Chennai Super Kings,169,3,201,1,Chennai Super Kings,Aditya Patel
+1122,2023,2023-03-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,Mumbai Indians,190,1,189,3,Delhi Capitals,Aditya Iyer
+1123,2023,2023-03-25,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,Lucknow Super Giants,201,3,169,2,Gujarat Titans,Kunal Nair
+1124,2023,2023-03-27,Mohali,PCA Stadium,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Punjab Kings,Sunrisers Hyderabad,171,2,183,1,Sunrisers Hyderabad,Samar Nair
+1125,2023,2023-03-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,field,Royal Challengers Bengaluru,Lucknow Super Giants,242,0,197,2,Royal Challengers Bengaluru,Kunal Nair
+1126,2023,2023-03-30,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,field,Lucknow Super Giants,Royal Challengers Bengaluru,172,0,207,2,Royal Challengers Bengaluru,Om Rao
+1127,2023,2023-04-01,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,bat,Kolkata Knight Riders,Lucknow Super Giants,208,1,166,2,Kolkata Knight Riders,Yash Verma
+1128,2023,2023-04-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Punjab Kings,Delhi Capitals,209,1,172,4,Punjab Kings,Ishaan Singh
+1129,2023,2023-04-05,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,Sunrisers Hyderabad,206,2,233,2,Sunrisers Hyderabad,Ayaan Desai
+1130,2023,2023-04-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,Chennai Super Kings,184,4,186,1,Chennai Super Kings,Manav Joshi
+1131,2023,2023-04-09,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Punjab Kings,Delhi Capitals,209,3,232,1,Delhi Capitals,Reyansh Kulkarni
+1132,2023,2023-04-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Chennai Super Kings,Delhi Capitals,190,6,217,4,Delhi Capitals,Aarav Das
+1133,2023,2023-04-14,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,215,1,212,1,Sunrisers Hyderabad,Rohan Gill
+1134,2023,2023-04-15,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Mumbai Indians,162,2,207,1,Mumbai Indians,Aditya Khan
+1135,2023,2023-04-17,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,Royal Challengers Bengaluru,222,2,203,1,Gujarat Titans,Kabir Singh
+1136,2023,2023-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat,Delhi Capitals,Gujarat Titans,215,2,163,2,Delhi Capitals,Aditya Iyer
+1137,2023,2023-04-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,Rajasthan Royals,220,1,189,3,Punjab Kings,Yash Sharma
+1138,2023,2023-04-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,Rajasthan Royals,Lucknow Super Giants,218,2,191,1,Rajasthan Royals,Arjun Patel
+1139,2023,2023-04-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Rajasthan Royals,Gujarat Titans,189,1,204,3,Gujarat Titans,Ishaan Patel
+1140,2023,2023-04-28,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Punjab Kings,Chennai Super Kings,208,3,166,2,Punjab Kings,Ritvik Desai
+1141,2023,2023-04-29,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,Gujarat Titans,Delhi Capitals,192,1,205,2,Delhi Capitals,Aditya Iyer
+1142,2023,2023-05-01,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,Delhi Capitals,212,3,222,0,Delhi Capitals,Neil Joshi
+1143,2023,2023-05-04,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,Punjab Kings,Royal Challengers Bengaluru,200,4,198,2,Punjab Kings,Kabir Singh
+1144,2023,2023-05-06,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Chennai Super Kings,206,5,212,1,Chennai Super Kings,Dhruv Mehta
+1145,2023,2023-05-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,Rajasthan Royals,141,1,240,3,Rajasthan Royals,Manav Desai
+1146,2023,2023-05-10,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,Sunrisers Hyderabad,193,2,211,5,Sunrisers Hyderabad,Rohan Sharma
+1147,2023,2023-05-12,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,Royal Challengers Bengaluru,205,3,162,2,Sunrisers Hyderabad,Kunal Patel
+1148,2023,2023-05-13,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Punjab Kings,219,2,187,0,Mumbai Indians,Ritvik Desai
+1149,2023,2023-05-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,Royal Challengers Bengaluru,202,2,229,2,Royal Challengers Bengaluru,Samar Desai
+1150,2023,2023-05-18,Mohali,PCA Stadium,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Punjab Kings,210,2,216,2,Punjab Kings,Dhruv Joshi
+1151,2023,2023-05-19,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,Kolkata Knight Riders,181,3,177,4,Mumbai Indians,Vivaan Verma
+1152,2023,2023-05-21,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Mumbai Indians,198,1,190,5,Sunrisers Hyderabad,Yash Gill
+1153,2023,2023-05-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,field,Gujarat Titans,Royal Challengers Bengaluru,189,2,189,2,Tie,Aarav Singh
+1154,2023,2023-05-26,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,173,1,179,5,Punjab Kings,Aditya Kapoor
+1155,2023,2023-05-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,Delhi Capitals,195,3,221,3,Delhi Capitals,Aditya Iyer
+1156,2023,2023-05-30,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Delhi Capitals,198,1,187,2,Mumbai Indians,Dev Khan
+1157,2023,2023-05-31,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Mumbai Indians,218,2,189,0,Lucknow Super Giants,Manav Kulkarni
+1158,2023,2023-06-03,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,field,Kolkata Knight Riders,Lucknow Super Giants,186,1,197,4,Lucknow Super Giants,Vivaan Singh
+1159,2023,2023-06-04,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Chennai Super Kings,177,2,174,1,Royal Challengers Bengaluru,Shaurya Iyer
+1160,2023,2023-06-07,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,Delhi Capitals,Royal Challengers Bengaluru,184,1,195,0,Royal Challengers Bengaluru,Rohan Gill
+1161,2023,2023-06-08,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Gujarat Titans,bat,Gujarat Titans,Delhi Capitals,199,1,159,3,Gujarat Titans,Yash Mehta
+1162,2023,2023-06-10,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,194,1,185,3,Sunrisers Hyderabad,Reyansh Singh
+1163,2023,2023-06-12,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,Delhi Capitals,211,0,214,3,Delhi Capitals,Manav Joshi
+1164,2023,2023-06-15,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Punjab Kings,Delhi Capitals,171,0,189,3,Delhi Capitals,Krish Reddy
+1165,2023,2023-06-16,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,Punjab Kings,223,0,191,2,Mumbai Indians,Aditya Khan
+1166,2023,2023-06-18,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,Chennai Super Kings,196,3,191,5,Mumbai Indians,Kabir Rao
+1167,2023,2023-06-21,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,Punjab Kings,210,3,208,2,Mumbai Indians,Samar Nair
+1168,2023,2023-06-22,Mohali,PCA Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Punjab Kings,Delhi Capitals,216,4,168,0,Punjab Kings,Arjun Sharma
+1169,2023,2023-06-25,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Mumbai Indians,204,3,187,5,Rajasthan Royals,Samar Patel
+1170,2023,2023-06-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,Chennai Super Kings,193,3,175,0,Delhi Capitals,Kabir Desai
+1171,2023,2023-06-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,221,3,193,3,Kolkata Knight Riders,Ishaan Singh
+1172,2023,2023-06-30,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field,Delhi Capitals,Lucknow Super Giants,185,0,188,3,Lucknow Super Giants,Dhruv Rao
+1173,2023,2023-07-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Rajasthan Royals,223,2,196,4,Sunrisers Hyderabad,Kunal Desai
+1174,2023,2023-07-04,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Lucknow Super Giants,189,2,170,1,Rajasthan Royals,Krish Kapoor
+1175,2023,2023-07-06,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,Sunrisers Hyderabad,221,1,176,4,Punjab Kings,Samar Nair
+1176,2023,2023-07-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,Delhi Capitals,243,4,231,2,Kolkata Knight Riders,Ishaan Khan
+1177,2023,2023-07-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,Kolkata Knight Riders,168,1,171,4,Kolkata Knight Riders,Neil Singh
+1178,2023,2023-07-13,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field,Sunrisers Hyderabad,Gujarat Titans,194,1,159,1,Sunrisers Hyderabad,Samar Mehta
+1179,2023,2023-07-14,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,bat,Lucknow Super Giants,Chennai Super Kings,223,4,226,0,Chennai Super Kings,Dev Desai
+1180,2023,2023-07-16,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,Delhi Capitals,194,3,205,3,Delhi Capitals,Manav Das
+1181,2024,2024-03-21,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat,Lucknow Super Giants,Delhi Capitals,191,2,210,0,Delhi Capitals,Vivaan Patel
+1182,2024,2024-03-22,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,Gujarat Titans,Kolkata Knight Riders,228,5,191,2,Gujarat Titans,Ishaan Kulkarni
+1183,2024,2024-03-24,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,Punjab Kings,149,3,198,1,Punjab Kings,Vivaan Rao
+1184,2024,2024-03-26,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Chennai Super Kings,Delhi Capitals,168,1,169,3,Delhi Capitals,Om Patel
+1185,2024,2024-03-29,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,179,1,182,2,Punjab Kings,Ishaan Singh
+1186,2024,2024-03-31,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,Kolkata Knight Riders,239,2,161,4,Mumbai Indians,Kabir Rao
+1187,2024,2024-04-01,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Sunrisers Hyderabad,216,1,183,7,Kolkata Knight Riders,Krish Nair
+1188,2024,2024-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,Rajasthan Royals,Lucknow Super Giants,205,4,185,3,Rajasthan Royals,Ishaan Mehta
+1189,2024,2024-04-05,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Gujarat Titans,field,Delhi Capitals,Gujarat Titans,218,3,207,0,Delhi Capitals,Ishaan Kulkarni
+1190,2024,2024-04-07,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,Gujarat Titans,Mumbai Indians,211,3,205,3,Gujarat Titans,Ritvik Nair
+1191,2024,2024-04-10,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,Delhi Capitals,Royal Challengers Bengaluru,181,1,187,2,Royal Challengers Bengaluru,Rohan Verma
+1192,2024,2024-04-12,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat,Lucknow Super Giants,Gujarat Titans,229,1,173,2,Lucknow Super Giants,Rohan Iyer
+1193,2024,2024-04-13,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,161,0,173,3,Royal Challengers Bengaluru,Ritvik Sharma
+1194,2024,2024-04-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bengaluru,Gujarat Titans,169,2,183,1,Gujarat Titans,Dev Rao
+1195,2024,2024-04-17,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Rajasthan Royals,Royal Challengers Bengaluru,211,1,178,0,Rajasthan Royals,Samar Kulkarni
+1196,2024,2024-04-19,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Lucknow Super Giants,195,2,196,0,Lucknow Super Giants,Dev Desai
+1197,2024,2024-04-22,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,bat,Chennai Super Kings,Royal Challengers Bengaluru,200,2,218,3,Royal Challengers Bengaluru,Om Rao
+1198,2024,2024-04-24,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,Chennai Super Kings,203,4,206,4,Chennai Super Kings,Ritvik Reddy
+1199,2024,2024-04-25,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Rajasthan Royals,186,4,185,5,Sunrisers Hyderabad,Om Singh
+1200,2024,2024-04-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Chennai Super Kings,Rajasthan Royals,222,1,174,4,Chennai Super Kings,Reyansh Nair
+1201,2024,2024-04-29,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,183,2,188,0,Royal Challengers Bengaluru,Vivaan Reddy
+1202,2024,2024-05-02,Mohali,PCA Stadium,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Punjab Kings,Gujarat Titans,193,1,205,2,Gujarat Titans,Shaurya Patel
+1203,2024,2024-05-04,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,Chennai Super Kings,Gujarat Titans,162,4,191,5,Gujarat Titans,Shaurya Patel
+1204,2024,2024-05-06,Mohali,PCA Stadium,Punjab Kings,Lucknow Super Giants,Punjab Kings,bat,Punjab Kings,Lucknow Super Giants,184,3,200,1,Lucknow Super Giants,Ishaan Mehta
+1205,2024,2024-05-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Rajasthan Royals,191,0,212,4,Rajasthan Royals,Yash Verma
+1206,2024,2024-05-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Mumbai Indians,174,3,185,0,Mumbai Indians,Ritvik Nair
+1207,2024,2024-05-12,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,Lucknow Super Giants,Mumbai Indians,177,1,209,3,Mumbai Indians,Rohan Iyer
+1208,2024,2024-05-14,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Royal Challengers Bengaluru,208,2,210,1,Royal Challengers Bengaluru,Yash Gill
+1209,2024,2024-05-16,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,Chennai Super Kings,212,3,228,0,Chennai Super Kings,Aditya Patel
+1210,2024,2024-05-18,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Mumbai Indians,184,2,190,1,Mumbai Indians,Yash Iyer
+1211,2024,2024-05-19,Mohali,PCA Stadium,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,Punjab Kings,193,0,180,2,Delhi Capitals,Reyansh Mehta
+1212,2024,2024-05-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,Punjab Kings,185,3,188,1,Punjab Kings,Aarav Mehta
+1213,2024,2024-05-24,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,field,Sunrisers Hyderabad,Lucknow Super Giants,188,3,201,1,Lucknow Super Giants,Ayaan Desai
+1214,2024,2024-05-26,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,Chennai Super Kings,Royal Challengers Bengaluru,209,5,214,3,Royal Challengers Bengaluru,Ayaan Gill
+1215,2024,2024-05-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Rajasthan Royals,Royal Challengers Bengaluru,178,1,207,2,Royal Challengers Bengaluru,Samar Desai
+1216,2024,2024-05-29,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Delhi Capitals,217,3,195,1,Mumbai Indians,Vivaan Verma
+1217,2024,2024-05-31,Mohali,PCA Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,Punjab Kings,191,2,201,2,Punjab Kings,Ritvik Desai
+1218,2024,2024-06-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Rajasthan Royals,192,1,185,4,Lucknow Super Giants,Shaurya Rao
+1219,2024,2024-06-05,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Chennai Super Kings,214,0,172,2,Lucknow Super Giants,Krish Das
+1220,2024,2024-06-06,Mohali,PCA Stadium,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Punjab Kings,189,2,172,4,Lucknow Super Giants,Aditya Kapoor
+1221,2024,2024-06-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Royal Challengers Bengaluru,189,0,207,1,Royal Challengers Bengaluru,Krish Joshi
+1222,2024,2024-06-10,Mohali,PCA Stadium,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,Punjab Kings,Royal Challengers Bengaluru,191,5,213,2,Royal Challengers Bengaluru,Yash Nair
+1223,2024,2024-06-13,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat,Mumbai Indians,Royal Challengers Bengaluru,203,0,208,2,Royal Challengers Bengaluru,Kabir Rao
+1224,2024,2024-06-15,Mohali,PCA Stadium,Punjab Kings,Lucknow Super Giants,Punjab Kings,field,Lucknow Super Giants,Punjab Kings,200,1,192,0,Lucknow Super Giants,Aarav Kapoor
+1225,2024,2024-06-17,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,Sunrisers Hyderabad,179,2,187,1,Sunrisers Hyderabad,Aarav Iyer
+1226,2024,2024-06-18,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Chennai Super Kings,193,1,197,4,Chennai Super Kings,Arjun Kulkarni
+1227,2024,2024-06-20,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Punjab Kings,215,3,212,3,Kolkata Knight Riders,Dev Joshi
+1228,2024,2024-06-22,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Delhi Capitals,208,2,171,1,Sunrisers Hyderabad,Ritvik Rao
+1229,2024,2024-06-24,Mohali,PCA Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,Chennai Super Kings,175,3,169,2,Punjab Kings,Aditya Patel
+1230,2024,2024-06-26,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Sunrisers Hyderabad,198,0,205,2,Sunrisers Hyderabad,Samar Desai
+1231,2024,2024-06-28,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,Chennai Super Kings,189,1,204,3,Chennai Super Kings,Rohan Joshi
+1232,2024,2024-07-01,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,Kolkata Knight Riders,Gujarat Titans,232,2,238,2,Gujarat Titans,Reyansh Verma
+1233,2024,2024-07-02,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,Gujarat Titans,Chennai Super Kings,203,2,184,2,Gujarat Titans,Kabir Desai
+1234,2024,2024-07-05,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,Punjab Kings,178,1,229,4,Punjab Kings,Ishaan Singh
+1235,2024,2024-07-07,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,field,Chennai Super Kings,Lucknow Super Giants,158,1,185,4,Lucknow Super Giants,Rohan Iyer
+1236,2024,2024-07-09,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,Rajasthan Royals,164,3,205,1,Rajasthan Royals,Kabir Reddy
+1237,2024,2024-07-10,Mohali,PCA Stadium,Punjab Kings,Gujarat Titans,Punjab Kings,bat,Punjab Kings,Gujarat Titans,214,2,168,4,Punjab Kings,Vivaan Desai
+1238,2024,2024-07-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,Punjab Kings,216,0,211,2,Royal Challengers Bengaluru,Neil Kulkarni
+1239,2024,2024-07-15,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,Rajasthan Royals,203,0,231,3,Rajasthan Royals,Manav Joshi
+1240,2024,2024-07-16,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,Rajasthan Royals,181,1,196,1,Rajasthan Royals,Samar Reddy
+1241,2025,2025-03-21,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Kolkata Knight Riders,185,0,184,1,Royal Challengers Bengaluru,Shaurya Nair
+1242,2025,2025-03-22,Mohali,PCA Stadium,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Punjab Kings,190,3,186,6,Lucknow Super Giants,Arjun Patel
+1243,2025,2025-03-24,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,field,Rajasthan Royals,Lucknow Super Giants,187,1,190,3,Lucknow Super Giants,Aditya Reddy
+1244,2025,2025-03-26,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,241,1,196,1,Kolkata Knight Riders,Krish Iyer
+1245,2025,2025-03-29,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Mumbai Indians,213,6,193,2,Rajasthan Royals,Reyansh Kapoor
+1246,2025,2025-03-30,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,Mumbai Indians,204,1,204,3,Tie,Rohan Reddy
+1247,2025,2025-04-02,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,Punjab Kings,227,2,180,5,Chennai Super Kings,Reyansh Mehta
+1248,2025,2025-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Rajasthan Royals,161,1,184,4,Rajasthan Royals,Aditya Das
+1249,2025,2025-04-06,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,Kolkata Knight Riders,187,3,177,1,Punjab Kings,Kabir Reddy
+1250,2025,2025-04-08,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Chennai Super Kings,186,1,165,2,Royal Challengers Bengaluru,Kunal Patel
+1251,2025,2025-04-09,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Gujarat Titans,196,1,182,2,Kolkata Knight Riders,Krish Gill
+1252,2025,2025-04-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,Punjab Kings,184,0,153,4,Chennai Super Kings,Krish Sharma
+1253,2025,2025-04-13,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,bat,Chennai Super Kings,Lucknow Super Giants,207,2,203,5,Chennai Super Kings,Ishaan Iyer
+1254,2025,2025-04-16,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,Royal Challengers Bengaluru,206,0,201,3,Lucknow Super Giants,Samar Desai
+1255,2025,2025-04-17,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,Sunrisers Hyderabad,Lucknow Super Giants,247,5,229,4,Sunrisers Hyderabad,Shaurya Sharma
+1256,2025,2025-04-20,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,176,2,184,4,Punjab Kings,Yash Reddy
+1257,2025,2025-04-22,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,Punjab Kings,164,4,162,2,Kolkata Knight Riders,Yash Reddy
+1258,2025,2025-04-24,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,Lucknow Super Giants,Mumbai Indians,212,5,208,1,Lucknow Super Giants,Aditya Khan
+1259,2025,2025-04-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,Rajasthan Royals,201,3,218,3,Rajasthan Royals,Rohan Khan
+1260,2025,2025-04-27,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field,Sunrisers Hyderabad,Gujarat Titans,192,1,201,0,Gujarat Titans,Rohan Joshi
+1261,2025,2025-04-29,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat,Lucknow Super Giants,Kolkata Knight Riders,186,2,184,3,Lucknow Super Giants,Shaurya Nair
+1262,2025,2025-05-02,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Sunrisers Hyderabad,Gujarat Titans,237,1,197,4,Sunrisers Hyderabad,Arjun Reddy
+1263,2025,2025-05-04,Mohali,PCA Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,Kolkata Knight Riders,187,2,173,2,Punjab Kings,Ishaan Khan
+1264,2025,2025-05-05,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field,Gujarat Titans,Kolkata Knight Riders,191,2,199,2,Kolkata Knight Riders,Aarav Kulkarni
+1265,2025,2025-05-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,Chennai Super Kings,206,3,238,2,Chennai Super Kings,Kunal Khan
+1266,2025,2025-05-10,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,Chennai Super Kings,160,4,239,4,Chennai Super Kings,Dev Joshi
+1267,2025,2025-05-11,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Kolkata Knight Riders,178,2,177,1,Sunrisers Hyderabad,Vivaan Sharma
+1268,2025,2025-05-14,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,Gujarat Titans,196,2,177,0,Delhi Capitals,Aarav Das
+1269,2025,2025-05-16,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Lucknow Super Giants,Delhi Capitals,200,0,186,4,Lucknow Super Giants,Dhruv Kapoor
+1270,2025,2025-05-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,Mumbai Indians,198,1,215,1,Mumbai Indians,Reyansh Kapoor
+1271,2025,2025-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Delhi Capitals,209,2,184,0,Royal Challengers Bengaluru,Neil Joshi
+1272,2025,2025-05-21,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Chennai Super Kings,Mumbai Indians,190,1,179,5,Chennai Super Kings,Yash Iyer
+1273,2025,2025-05-23,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,Gujarat Titans,Chennai Super Kings,222,1,187,0,Gujarat Titans,Samar Reddy
+1274,2025,2025-05-26,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,bat,Gujarat Titans,Royal Challengers Bengaluru,218,4,154,4,Gujarat Titans,Yash Nair
+1275,2025,2025-05-28,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,Sunrisers Hyderabad,212,2,212,0,Tie,Neil Desai
+1276,2025,2025-05-30,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Chennai Super Kings,Lucknow Super Giants,226,1,176,2,Chennai Super Kings,Neil Singh
+1277,2025,2025-06-01,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Mumbai Indians,Royal Challengers Bengaluru,214,1,179,2,Mumbai Indians,Ayaan Khan
+1278,2025,2025-06-02,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Chennai Super Kings,153,2,215,4,Chennai Super Kings,Ishaan Rao
+1279,2025,2025-06-04,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,Sunrisers Hyderabad,165,1,248,4,Sunrisers Hyderabad,Ishaan Kulkarni
+1280,2025,2025-06-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,Punjab Kings,195,1,167,4,Delhi Capitals,Krish Reddy
+1281,2025,2025-06-08,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Chennai Super Kings,Gujarat Titans,180,2,225,2,Gujarat Titans,Yash Mehta
+1282,2025,2025-06-10,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,Sunrisers Hyderabad,196,0,163,1,Kolkata Knight Riders,Yash Reddy
+1283,2025,2025-06-13,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,bat,Lucknow Super Giants,Punjab Kings,181,1,209,3,Punjab Kings,Vivaan Singh
+1284,2025,2025-06-15,Mohali,PCA Stadium,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,Punjab Kings,183,2,192,3,Punjab Kings,Samar Nair
+1285,2025,2025-06-16,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field,Delhi Capitals,Royal Challengers Bengaluru,189,4,179,1,Delhi Capitals,Kabir Singh
+1286,2025,2025-06-19,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat,Gujarat Titans,Kolkata Knight Riders,188,2,189,0,Kolkata Knight Riders,Aditya Verma
+1287,2025,2025-06-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,bat,Kolkata Knight Riders,Gujarat Titans,189,3,190,0,Gujarat Titans,Ishaan Kulkarni
+1288,2025,2025-06-23,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,Sunrisers Hyderabad,194,2,199,3,Sunrisers Hyderabad,Ritvik Khan
+1289,2025,2025-06-25,Mohali,PCA Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,Chennai Super Kings,176,1,253,3,Chennai Super Kings,Aditya Kapoor
+1290,2025,2025-06-26,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,Kolkata Knight Riders,199,2,189,1,Chennai Super Kings,Yash Kapoor
+1291,2025,2025-06-29,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,Chennai Super Kings,190,3,215,2,Chennai Super Kings,Aditya Joshi
+1292,2025,2025-06-30,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field,Gujarat Titans,Kolkata Knight Riders,196,4,182,1,Gujarat Titans,Aditya Nair
+1293,2025,2025-07-02,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,Delhi Capitals,Royal Challengers Bengaluru,176,6,178,2,Royal Challengers Bengaluru,Kunal Joshi
+1294,2025,2025-07-05,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,Chennai Super Kings,192,0,205,2,Chennai Super Kings,Manav Reddy
+1295,2025,2025-07-07,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,Delhi Capitals,169,1,207,1,Delhi Capitals,Rohan Reddy
+1296,2025,2025-07-09,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Delhi Capitals,Gujarat Titans,156,3,195,5,Gujarat Titans,Arjun Sharma
+1297,2025,2025-07-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,Punjab Kings,177,0,168,2,Royal Challengers Bengaluru,Reyansh Mehta
+1298,2025,2025-07-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,Rajasthan Royals,213,4,174,4,Kolkata Knight Riders,Om Singh
+1299,2025,2025-07-15,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Mumbai Indians,183,1,190,2,Mumbai Indians,Krish Verma
+1300,2025,2025-07-17,Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Kolkata Knight Riders,174,2,200,0,Kolkata Knight Riders,Vivaan Sharma

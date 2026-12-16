@@ -1,0 +1,17 @@
+Order_ID,Order_Date,Region,Salesperson,Product,Category,Quantity,Unit_Cost,Discount,Unit_Price
+1001,2026-11-01,North,Asha,Laptop Stand,Accessories,2,1200,0.1,1500
+1002,2026-11-01,South,Ravi,Wireless Mouse,Electronics,3,650,0.05,900
+1003,2026-11-02,East,Neha,Keyboard,Electronics,2,900,0.0,1100
+1004,2026-11-02,West,Amit,Office Chair,Furniture,1,5200,0.15,6100
+1005,2026-11-03,North,Priya,Notebook,Stationery,10,80,0.05,120
+1006,2026-11-03,South,Karan,Desk Lamp,Accessories,2,750,0.1,950
+1007,2026-11-04,East,Meera,Water Bottle,Lifestyle,4,350,0.0,500
+1008,2026-11-04,West,Ishaan,Monitor,Electronics,1,8500,0.12,9800
+1009,2026-11-05,North,Asha,Keyboard,Electronics,1,900,0.2,1100
+1010,2026-11-05,South,Ravi,Laptop Stand,Accessories,3,1200,0.05,1500
+1011,2026-11-06,East,Neha,Office Chair,Furniture,2,5200,0.1,6100
+1012,2026-11-06,West,Amit,Notebook,Stationery,12,80,0.0,120
+1013,2026-11-07,North,Priya,Monitor,Electronics,1,8500,0.05,9800
+1014,2026-11-07,South,Karan,Water Bottle,Lifestyle,5,350,0.1,500
+1015,2026-11-08,East,Meera,Wireless Mouse,Electronics,4,650,0.15,900
+1016,2026-11-08,West,Ishaan,Desk Lamp,Accessories,2,750,0.05,950
